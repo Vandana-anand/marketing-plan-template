@@ -26,12 +26,15 @@ Stop staring at a blank page. This template walks you through 11 sections with a
 
 ## 🚀 How to Use It
 
-**Option 1: Use it on GitHub**
+**⬇️ Easiest: download the Word version**
+👉 **[Download marketing-plan-template.docx](https://github.com/Vandana-anand/marketing-plan-template/raw/main/marketing-plan-template.docx)**, then open it in Microsoft Word or Google Docs and type over the grey text.
+
+**Or use the Markdown version on GitHub**
 1. Click **Use this template** (or **Fork**) at the top of this page.
 2. Open `marketing-plan.md` and click the ✏️ edit icon.
 3. Replace the `[bracketed]` text with your own details.
 
-**Option 2: Download it**
+**Or download everything**
 1. Click **Code → Download ZIP**.
 2. Open `marketing-plan.md` in any Markdown editor (Notion, Obsidian, Typora or VS Code), or paste it into Google Docs.
 
