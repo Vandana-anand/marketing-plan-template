@@ -222,4 +222,4 @@
 
 ---
 
-*Template from [Marketing Plan Template](https://github.com/YOUR-USERNAME/marketing-plan-template). Want the full version with a worked example, spreadsheets, and Notion/Google Docs versions? [Get the Premium Kit →](#)*
+*Template from [Marketing Plan Template](https://github.com/Vandana-anand/marketing-plan-template). Want the full version with a worked example, spreadsheets, and Notion/Google Docs versions? [Get the Premium Kit →](#)*
